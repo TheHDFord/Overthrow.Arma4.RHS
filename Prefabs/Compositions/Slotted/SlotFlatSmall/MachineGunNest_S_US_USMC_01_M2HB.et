@@ -2,16 +2,16 @@ GenericEntity : "{9D720679B696FEE1}Prefabs/Compositions/Slotted/SlotFlatSmall/Ma
  ID "52F07DE9010CEE6C"
  {
   GenericEntity {
-   ID "58FEB998F725D22B"
+   ID "5CCCBEC1C8877BB1"
    {
-    GameEntity {
-     ID "58FEB9990956355A"
+    Turret {
+     ID "5CB0D9912C9F8B8C"
      components {
       SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
        CompartmentSlots {
         TurretCompartmentSlot TurretCompartment {
-         m_DefaultOccupantData SCR_DefaultOccupantData "{59BAA9F0A2B5D5D1}" {
-          m_sDefaultOccupantPrefab "{7F333C03AF1F712B}Prefabs/Characters/Factions/BLUFOR/RHS_US_USMC/Character_US_USMC_Rifleman.et"
+         m_DefaultOccupantData SCR_DefaultOccupantData "{59BAA9F0A91122A9}" {
+          m_sDefaultOccupantPrefab "{CB4B1645B748D5D4}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/RHS_USAF_USMC_MEF/Character_RHS_USAF_USMC_Rifleman.et"
          }
         }
        }

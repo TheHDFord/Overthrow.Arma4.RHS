@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6BD94D1635F9A858}Prefabs/Groups/BLUFOR/RHS_USAF/OVT_Group_RHS_USAF_Sniper.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
